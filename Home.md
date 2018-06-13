@@ -1,6 +1,6 @@
 # Welcome to the WhatsAppAPI wiki!
 
-This code works in connection with a [NiceAPI.net](niceapi.net) account.
+This code works in connection with a [NiceAPI.net](https://niceapi.net/) account.
 
 ### The most common host responses are:
 * queued :--> Your message will be delivered soon.
